@@ -1,0 +1,13 @@
+# experiment outputs
+results/
+plot_loss_v2_*/
+plot_auc_std_lat_*/
+plot_esperimento/
+*.npy
+*.csv
+*.weights.h5
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
