@@ -2,19 +2,16 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21%20%2F%20Keras%203-FF6F00?logo=tensorflow&logoColor=white)
-![Datasets](https://img.shields.io/badge/data-MNIST%20%C2%B7%20Fashion--MNIST-555)
+![Datasets](https://img.shields.io/badge/data-MNIST%2C%20Fashion--MNIST-555)
 ![Tested](https://img.shields.io/badge/tested-smoke%20run-2ea44f)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**Teach an autoencoder to *fail* on anomalies.** Autoencoders flag anomalies because they reconstruct them badly. The few labelled anomalies you may have are usually thrown away. Here they are used for **Negative Learning**: training alternates between reconstructing normal data well and reconstructing known anomalies *badly*, so that the reconstruction error separates the two more sharply.
+## Abstract
+Autoencoders are widely used for anomaly detection: trained to reconstruct normal data, they reconstruct unusual inputs poorly, and the reconstruction error serves as an anomaly score. In practice, however, they often generalise well enough to reconstruct anomalies too, and in the semi-supervised setting the few labelled anomalies that are available are usually left out of training. This project studies **Negative Learning** (Munawar et al., 2017), which uses those labelled anomalies explicitly. Training alternates two phases on the same weights: a positive phase that minimises the reconstruction error on normal data, and a negative phase that maximises it on the known anomalies, so that the model learns to reconstruct only the normal distribution. The method is first reproduced on MNIST and then evaluated on Fashion-MNIST with the few-anomaly protocol of Angiulli, Fassetti and Ferragina (2023): each class in turn is taken as normal and each other class as the known anomaly, with 8 to 128 labelled anomalies, for a total of **450 training runs**, followed by a study of the latent-space size. With only **8 labelled anomalies**, the mean ROC-AUC ranges from about **0.80 to 0.99** depending on the normal class, on a test set that also contains anomaly types never seen in training. A latent space of 50 to 100 units works best for most classes.
+
+**Keywords:** anomaly detection, autoencoders, negative learning, semi-supervised learning, TensorFlow, Keras
 
 <p align="center"><img alt="MNIST reconstructions: normal digits reconstructed well, anomalies destroyed" src="assets/mnist_reconstructions.png" width="760"></p>
-
-> [!NOTE]
-> **In a nutshell.**
-> - An autoencoder compresses an image and rebuilds it. If it was trained only on "normal" images, it rebuilds unusual ones poorly, and that **reconstruction error is the anomaly score**.
-> - Negative Learning adds a second training phase that **pushes the error up** on the few anomalies we know about.
-> - On Fashion-MNIST, **8 labelled anomalies are already enough** for a mean ROC-AUC between ≈ 0.80 and ≈ 0.99, depending on the normal class.
 
 ## Contents
 - [How it works](#how-it-works)
