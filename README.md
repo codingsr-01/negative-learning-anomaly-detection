@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## Abstract
-Autoencoders are widely used for anomaly detection: trained to reconstruct normal data, they reconstruct unusual inputs poorly, and the reconstruction error serves as an anomaly score. In practice, however, they often generalise well enough to reconstruct anomalies too, and in the semi-supervised setting the few labelled anomalies that are available are usually left out of training. This project studies **Negative Learning** (Munawar et al., 2017), which uses those labelled anomalies explicitly. Training alternates two phases on the same weights: a positive phase that minimises the reconstruction error on normal data, and a negative phase that maximises it on the known anomalies, so that the model learns to reconstruct only the normal distribution. The method is first reproduced on MNIST and then evaluated on Fashion-MNIST with the few-anomaly protocol of Angiulli, Fassetti and Ferragina (2023): each class in turn is taken as normal and each other class as the known anomaly, with 8 to 128 labelled anomalies, for a total of **450 training runs**, followed by a study of the latent-space size. With only **8 labelled anomalies**, the mean ROC-AUC ranges from about **0.80 to 0.99** depending on the normal class, on a test set that also contains anomaly types never seen in training. A latent space of 50 to 100 units works best for most classes.
+Autoencoders are widely used for anomaly detection: trained to reconstruct normal data, they reconstruct unusual inputs poorly, and the reconstruction error serves as an anomaly score. In practice, however, they often generalise well enough to reconstruct anomalies too, and in the semi-supervised setting the few labelled anomalies that are available are usually left out of training. This project studies **Negative Learning** (Munawar et al., 2017), which uses those labelled anomalies explicitly. Training alternates two phases on the same weights: a positive phase that minimises the reconstruction error on normal data, and a negative phase that maximises it on the known anomalies, so that the model learns to reconstruct only the normal distribution. The method is first reproduced on MNIST and then evaluated on Fashion-MNIST with the few-anomaly protocol of Angiulli, Fassetti and Ferragina (2023): each class in turn is taken as normal and each other class as the known anomaly, with 8 to 128 labelled anomalies, for a total of **450 training runs**, followed by 270 more on the size of the latent space. With only **8 labelled anomalies**, the mean ROC-AUC ranges from about **0.80 to 0.99** depending on the normal class, on a test set that also contains anomaly types never seen in training. The size of the latent space matters little on average, and the few failures happen when the labelled anomalies closely resemble the normal class, such as sandals for ankle boots.
 
 **Keywords:** anomaly detection, autoencoders, negative learning, semi-supervised learning, TensorFlow, Keras
 
@@ -50,23 +50,38 @@ The model is a shallow autoencoder (Dense 784 → latent with ReLU, then Dense �
 
 ### 1. How many labelled anomalies are needed? (Fashion-MNIST)
 - Every normal class *k* is paired with every other class *i* as the known anomaly, with 8, 16, 32, 64 or 128 labelled anomalies (latent size 500).
-- That makes 10 × 9 × 5 = **450 training runs**.
-- Each plot shows the mean ± std ROC-AUC over the 9 anomaly classes.
+- That makes 10 × 9 × 5 = **450 training runs**. Each cell below averages the 9 runs of one normal class, one per anomaly class.
 
-![AUC vs number of anomalies](assets/auc_vs_num_anomalies.png)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/auc-anomalies-dark.svg">
+  <img alt="Heatmap of mean ROC-AUC by normal class and number of labelled anomalies: from 0.796 (Shirt) to 0.991 (Sneaker) with 8 anomalies; Ankle boot drops from 16 anomalies on, Sneaker and Shirt at 128" src="assets/auc-anomalies-light.svg" width="640">
+</picture>
+</p>
 
-- The mean AUC goes from **≈ 0.80** (Shirt) to **≈ 0.99** (Trouser, Sneaker).
-- **Eight labelled anomalies are already enough.** A badly reconstructed anomaly weighs heavily in the loss, so a few anomalies are not drowned out by the normal data.
-- For most classes the AUC grows slightly with more anomalies. Sneaker and Shirt drop at 128, with high variance.
+- With 8 labelled anomalies the mean AUC goes from **0.796** (Shirt) to **0.991** (Sneaker).
+- **Eight labelled anomalies are already enough.** Averaged over all classes, the AUC is 0.921 with 8 anomalies and 0.922 with 64. A badly reconstructed anomaly weighs heavily in the loss, so a few anomalies are not drowned out by the normal data.
+- **More anomalies can hurt when they look like the normal class.** 6 of the 450 runs fell below 0.75, all with a known anomaly very similar to the normal class:
+  - *Ankle boot* with *Sandal* as the anomaly, from 16 anomalies on (AUC 0.54–0.61);
+  - with 128 anomalies, *Sneaker* with *Sandal* (0.28) and *Shirt* with *Coat* (0.46).
+
+  Pushing the error up on many sandals probably also spoils the reconstruction of the other shoes.
 
 ### 2. How big should the latent space be? (Fashion-MNIST)
-- 8 labelled anomalies, latent size 10, 50, 100 or 500;
-- 10 × 9 × 4 configurations.
+- 8 labelled anomalies, latent size 10, 50 or 100: another 10 × 9 × 3 = **270 runs**. Size 500 comes from experiment 1.
 
-![AUC vs latent size](assets/auc_vs_latent_dim.png)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/auc-latent-dark.svg">
+  <img alt="Heatmap of mean ROC-AUC by normal class and latent size 10, 50, 100, 500: differences are small; Shirt is best with 10, Bag with 500" src="assets/auc-latent-light.svg" width="640">
+</picture>
+</p>
 
-- For 6 of the 10 normal classes, the AUC stays flat or gets worse at 500.
-- **50–100** is the best trade-off for most classes.
+- **The size matters little on average**: over all classes the mean AUC is 0.920 with 10, 0.923 with 50, 0.923 with 100 and 0.921 with 500.
+- For 7 of the 10 classes, 500 is no better than a smaller size. The largest effects go in opposite directions: *Shirt* works best with 10 (0.833, against 0.796 with 500), *Bag* with 500 (0.917, against 0.866 with 10).
+- **50–100** is a safe default, as the report concludes, but the best size depends on the class.
+
+All 720 AUC values are in [`data/fashion_mnist_auc.csv`](data/fashion_mnist_auc.csv), one row per run.
 
 ### 3. What does the network actually do? (MNIST, figure at the top)
 - **Normal digits** (the 8s) are rebuilt faithfully.
@@ -74,7 +89,7 @@ The model is a shallow autoencoder (Dense 784 → latent with ReLU, then Dense �
 - **Anomalies never seen in training** behave inconsistently: many get a high error, but some (e.g. 2s and 4s) are rebuilt almost perfectly.
 
 > [!TIP]
-> The inconsistent behaviour on unseen anomalies is the method's main limit. An **adaptive schedule** that balances negative and positive iterations is the natural next step.
+> The method has two limits: it behaves inconsistently on anomalies never seen in training, and it can collapse when the known anomalies look like the normal class. An **adaptive schedule** that balances negative and positive iterations is the natural next step.
 
 <sub>Compute: experiment 1 took about 100 h on a CPU, reduced to about 10 h by running in parallel on Kaggle. Experiment 2 went from about 30 h to about 3 h.</sub>
 
@@ -90,7 +105,7 @@ python application.py --experiment latent --total-eps 1 --negative-eps 1 --norma
 ```
 - MNIST and Fashion-MNIST are downloaded automatically by Keras.
 - Results go to `results/`: one CSV of AUC values per normal class, the loss histories and the ROC plots.
-- [`visualization.py`](src/visualization.py) turns them into the plots above.
+- [`visualization.py`](src/visualization.py) draws the AUC (mean ± std), loss and reconstruction plots from them.
 
 ## What was verified and fixed
 All three experiments run end to end with **Python 3.10, TensorFlow 2.21 (Keras 3) and NumPy 2.2**. A quick run with 1 iteration already gives an AUC of 0.907 for *Top vs Trouser*, against 0.91 in the report.
@@ -113,6 +128,7 @@ src/
   AE_architectures.py       shallow / deep / convolutional / PCA autoencoders *
   create_dataset.py         one-vs-many / one-vs-all splits of MNIST, Fashion-MNIST, CIFAR-10 *
   visualization.py          AUC (mean ± std), loss and reconstruction plots
+data/fashion_mnist_auc.csv  ROC-AUC of all 720 runs of the original experiments
 docs/report_it.pdf          full project report (Italian, 32 pages)
 assets/                     figures used in this README
 ```

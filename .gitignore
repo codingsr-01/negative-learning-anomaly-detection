@@ -11,3 +11,4 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+!data/fashion_mnist_auc.csv

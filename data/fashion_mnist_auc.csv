@@ -1,0 +1,721 @@
+experiment,normal_class,anomaly_class,labelled_anomalies,latent_dim,roc_auc
+num_anomalies,Top,Trouser,8,500,0.916639
+num_anomalies,Top,Trouser,16,500,0.920162
+num_anomalies,Top,Trouser,32,500,0.918515
+num_anomalies,Top,Trouser,64,500,0.923288
+num_anomalies,Top,Trouser,128,500,0.927034
+latent_dim,Top,Trouser,8,10,0.922426
+latent_dim,Top,Trouser,8,50,0.918361
+latent_dim,Top,Trouser,8,100,0.919636
+num_anomalies,Top,Pullover,8,500,0.913105
+num_anomalies,Top,Pullover,16,500,0.927795
+num_anomalies,Top,Pullover,32,500,0.936914
+num_anomalies,Top,Pullover,64,500,0.935736
+num_anomalies,Top,Pullover,128,500,0.935166
+latent_dim,Top,Pullover,8,10,0.924059
+latent_dim,Top,Pullover,8,50,0.924627
+latent_dim,Top,Pullover,8,100,0.928215
+num_anomalies,Top,Dress,8,500,0.919453
+num_anomalies,Top,Dress,16,500,0.929426
+num_anomalies,Top,Dress,32,500,0.932378
+num_anomalies,Top,Dress,64,500,0.934463
+num_anomalies,Top,Dress,128,500,0.932929
+latent_dim,Top,Dress,8,10,0.918968
+latent_dim,Top,Dress,8,50,0.927495
+latent_dim,Top,Dress,8,100,0.917239
+num_anomalies,Top,Coat,8,500,0.922977
+num_anomalies,Top,Coat,16,500,0.930466
+num_anomalies,Top,Coat,32,500,0.934845
+num_anomalies,Top,Coat,64,500,0.940495
+num_anomalies,Top,Coat,128,500,0.941651
+latent_dim,Top,Coat,8,10,0.933214
+latent_dim,Top,Coat,8,50,0.926476
+latent_dim,Top,Coat,8,100,0.932251
+num_anomalies,Top,Sandal,8,500,0.904595
+num_anomalies,Top,Sandal,16,500,0.902933
+num_anomalies,Top,Sandal,32,500,0.902216
+num_anomalies,Top,Sandal,64,500,0.905644
+num_anomalies,Top,Sandal,128,500,0.907458
+latent_dim,Top,Sandal,8,10,0.921253
+latent_dim,Top,Sandal,8,50,0.916393
+latent_dim,Top,Sandal,8,100,0.910132
+num_anomalies,Top,Shirt,8,500,0.919921
+num_anomalies,Top,Shirt,16,500,0.923970
+num_anomalies,Top,Shirt,32,500,0.929189
+num_anomalies,Top,Shirt,64,500,0.930141
+num_anomalies,Top,Shirt,128,500,0.932099
+latent_dim,Top,Shirt,8,10,0.921934
+latent_dim,Top,Shirt,8,50,0.925415
+latent_dim,Top,Shirt,8,100,0.928109
+num_anomalies,Top,Sneaker,8,500,0.902474
+num_anomalies,Top,Sneaker,16,500,0.903750
+num_anomalies,Top,Sneaker,32,500,0.904143
+num_anomalies,Top,Sneaker,64,500,0.903560
+num_anomalies,Top,Sneaker,128,500,0.905154
+latent_dim,Top,Sneaker,8,10,0.922134
+latent_dim,Top,Sneaker,8,50,0.916541
+latent_dim,Top,Sneaker,8,100,0.912733
+num_anomalies,Top,Bag,8,500,0.899402
+num_anomalies,Top,Bag,16,500,0.905624
+num_anomalies,Top,Bag,32,500,0.908537
+num_anomalies,Top,Bag,64,500,0.910982
+num_anomalies,Top,Bag,128,500,0.914192
+latent_dim,Top,Bag,8,10,0.919612
+latent_dim,Top,Bag,8,50,0.919729
+latent_dim,Top,Bag,8,100,0.918208
+num_anomalies,Top,Ankle boot,8,500,0.901502
+num_anomalies,Top,Ankle boot,16,500,0.902368
+num_anomalies,Top,Ankle boot,32,500,0.907842
+num_anomalies,Top,Ankle boot,64,500,0.904408
+num_anomalies,Top,Ankle boot,128,500,0.905594
+latent_dim,Top,Ankle boot,8,10,0.921779
+latent_dim,Top,Ankle boot,8,50,0.921610
+latent_dim,Top,Ankle boot,8,100,0.914060
+num_anomalies,Trouser,Top,8,500,0.988293
+num_anomalies,Trouser,Top,16,500,0.988929
+num_anomalies,Trouser,Top,32,500,0.988965
+num_anomalies,Trouser,Top,64,500,0.988967
+num_anomalies,Trouser,Top,128,500,0.974265
+latent_dim,Trouser,Top,8,10,0.990521
+latent_dim,Trouser,Top,8,50,0.989828
+latent_dim,Trouser,Top,8,100,0.988536
+num_anomalies,Trouser,Pullover,8,500,0.989081
+num_anomalies,Trouser,Pullover,16,500,0.989814
+num_anomalies,Trouser,Pullover,32,500,0.988572
+num_anomalies,Trouser,Pullover,64,500,0.991718
+num_anomalies,Trouser,Pullover,128,500,0.991044
+latent_dim,Trouser,Pullover,8,10,0.985818
+latent_dim,Trouser,Pullover,8,50,0.989471
+latent_dim,Trouser,Pullover,8,100,0.990780
+num_anomalies,Trouser,Dress,8,500,0.992682
+num_anomalies,Trouser,Dress,16,500,0.993214
+num_anomalies,Trouser,Dress,32,500,0.992661
+num_anomalies,Trouser,Dress,64,500,0.984394
+num_anomalies,Trouser,Dress,128,500,0.993895
+latent_dim,Trouser,Dress,8,10,0.990206
+latent_dim,Trouser,Dress,8,50,0.992076
+latent_dim,Trouser,Dress,8,100,0.990573
+num_anomalies,Trouser,Coat,8,500,0.989799
+num_anomalies,Trouser,Coat,16,500,0.990010
+num_anomalies,Trouser,Coat,32,500,0.991183
+num_anomalies,Trouser,Coat,64,500,0.990264
+num_anomalies,Trouser,Coat,128,500,0.990948
+latent_dim,Trouser,Coat,8,10,0.988033
+latent_dim,Trouser,Coat,8,50,0.988766
+latent_dim,Trouser,Coat,8,100,0.990043
+num_anomalies,Trouser,Sandal,8,500,0.987098
+num_anomalies,Trouser,Sandal,16,500,0.987123
+num_anomalies,Trouser,Sandal,32,500,0.987276
+num_anomalies,Trouser,Sandal,64,500,0.987904
+num_anomalies,Trouser,Sandal,128,500,0.987513
+latent_dim,Trouser,Sandal,8,10,0.985746
+latent_dim,Trouser,Sandal,8,50,0.988924
+latent_dim,Trouser,Sandal,8,100,0.987672
+num_anomalies,Trouser,Shirt,8,500,0.990056
+num_anomalies,Trouser,Shirt,16,500,0.990691
+num_anomalies,Trouser,Shirt,32,500,0.992113
+num_anomalies,Trouser,Shirt,64,500,0.994623
+num_anomalies,Trouser,Shirt,128,500,0.992712
+latent_dim,Trouser,Shirt,8,10,0.987325
+latent_dim,Trouser,Shirt,8,50,0.991807
+latent_dim,Trouser,Shirt,8,100,0.990559
+num_anomalies,Trouser,Sneaker,8,500,0.987365
+num_anomalies,Trouser,Sneaker,16,500,0.987287
+num_anomalies,Trouser,Sneaker,32,500,0.987049
+num_anomalies,Trouser,Sneaker,64,500,0.987422
+num_anomalies,Trouser,Sneaker,128,500,0.987148
+latent_dim,Trouser,Sneaker,8,10,0.986952
+latent_dim,Trouser,Sneaker,8,50,0.988774
+latent_dim,Trouser,Sneaker,8,100,0.987750
+num_anomalies,Trouser,Bag,8,500,0.987524
+num_anomalies,Trouser,Bag,16,500,0.987967
+num_anomalies,Trouser,Bag,32,500,0.988227
+num_anomalies,Trouser,Bag,64,500,0.988093
+num_anomalies,Trouser,Bag,128,500,0.989560
+latent_dim,Trouser,Bag,8,10,0.987014
+latent_dim,Trouser,Bag,8,50,0.989443
+latent_dim,Trouser,Bag,8,100,0.988951
+num_anomalies,Trouser,Ankle boot,8,500,0.987032
+num_anomalies,Trouser,Ankle boot,16,500,0.987100
+num_anomalies,Trouser,Ankle boot,32,500,0.987111
+num_anomalies,Trouser,Ankle boot,64,500,0.987243
+num_anomalies,Trouser,Ankle boot,128,500,0.987386
+latent_dim,Trouser,Ankle boot,8,10,0.986595
+latent_dim,Trouser,Ankle boot,8,50,0.988803
+latent_dim,Trouser,Ankle boot,8,100,0.987002
+num_anomalies,Pullover,Top,8,500,0.896920
+num_anomalies,Pullover,Top,16,500,0.904041
+num_anomalies,Pullover,Top,32,500,0.913444
+num_anomalies,Pullover,Top,64,500,0.905876
+num_anomalies,Pullover,Top,128,500,0.914642
+latent_dim,Pullover,Top,8,10,0.895688
+latent_dim,Pullover,Top,8,50,0.892335
+latent_dim,Pullover,Top,8,100,0.889121
+num_anomalies,Pullover,Trouser,8,500,0.890218
+num_anomalies,Pullover,Trouser,16,500,0.893545
+num_anomalies,Pullover,Trouser,32,500,0.895446
+num_anomalies,Pullover,Trouser,64,500,0.894759
+num_anomalies,Pullover,Trouser,128,500,0.896575
+latent_dim,Pullover,Trouser,8,10,0.887071
+latent_dim,Pullover,Trouser,8,50,0.888218
+latent_dim,Pullover,Trouser,8,100,0.890102
+num_anomalies,Pullover,Dress,8,500,0.895770
+num_anomalies,Pullover,Dress,16,500,0.899541
+num_anomalies,Pullover,Dress,32,500,0.899935
+num_anomalies,Pullover,Dress,64,500,0.902520
+num_anomalies,Pullover,Dress,128,500,0.909288
+latent_dim,Pullover,Dress,8,10,0.890824
+latent_dim,Pullover,Dress,8,50,0.891658
+latent_dim,Pullover,Dress,8,100,0.892235
+num_anomalies,Pullover,Coat,8,500,0.885938
+num_anomalies,Pullover,Coat,16,500,0.893761
+num_anomalies,Pullover,Coat,32,500,0.903828
+num_anomalies,Pullover,Coat,64,500,0.910560
+num_anomalies,Pullover,Coat,128,500,0.899215
+latent_dim,Pullover,Coat,8,10,0.904194
+latent_dim,Pullover,Coat,8,50,0.887288
+latent_dim,Pullover,Coat,8,100,0.887363
+num_anomalies,Pullover,Sandal,8,500,0.889611
+num_anomalies,Pullover,Sandal,16,500,0.887811
+num_anomalies,Pullover,Sandal,32,500,0.885879
+num_anomalies,Pullover,Sandal,64,500,0.885711
+num_anomalies,Pullover,Sandal,128,500,0.884670
+latent_dim,Pullover,Sandal,8,10,0.885954
+latent_dim,Pullover,Sandal,8,50,0.889295
+latent_dim,Pullover,Sandal,8,100,0.888146
+num_anomalies,Pullover,Shirt,8,500,0.896201
+num_anomalies,Pullover,Shirt,16,500,0.898111
+num_anomalies,Pullover,Shirt,32,500,0.901954
+num_anomalies,Pullover,Shirt,64,500,0.916715
+num_anomalies,Pullover,Shirt,128,500,0.922201
+latent_dim,Pullover,Shirt,8,10,0.890805
+latent_dim,Pullover,Shirt,8,50,0.888988
+latent_dim,Pullover,Shirt,8,100,0.891363
+num_anomalies,Pullover,Sneaker,8,500,0.885559
+num_anomalies,Pullover,Sneaker,16,500,0.886230
+num_anomalies,Pullover,Sneaker,32,500,0.885197
+num_anomalies,Pullover,Sneaker,64,500,0.886893
+num_anomalies,Pullover,Sneaker,128,500,0.884148
+latent_dim,Pullover,Sneaker,8,10,0.894281
+latent_dim,Pullover,Sneaker,8,50,0.887151
+latent_dim,Pullover,Sneaker,8,100,0.889519
+num_anomalies,Pullover,Bag,8,500,0.886010
+num_anomalies,Pullover,Bag,16,500,0.887521
+num_anomalies,Pullover,Bag,32,500,0.886137
+num_anomalies,Pullover,Bag,64,500,0.889496
+num_anomalies,Pullover,Bag,128,500,0.888903
+latent_dim,Pullover,Bag,8,10,0.901475
+latent_dim,Pullover,Bag,8,50,0.891816
+latent_dim,Pullover,Bag,8,100,0.887087
+num_anomalies,Pullover,Ankle boot,8,500,0.881652
+num_anomalies,Pullover,Ankle boot,16,500,0.884765
+num_anomalies,Pullover,Ankle boot,32,500,0.885498
+num_anomalies,Pullover,Ankle boot,64,500,0.884514
+num_anomalies,Pullover,Ankle boot,128,500,0.881874
+latent_dim,Pullover,Ankle boot,8,10,0.882077
+latent_dim,Pullover,Ankle boot,8,50,0.886346
+latent_dim,Pullover,Ankle boot,8,100,0.888257
+num_anomalies,Dress,Top,8,500,0.916909
+num_anomalies,Dress,Top,16,500,0.930008
+num_anomalies,Dress,Top,32,500,0.934583
+num_anomalies,Dress,Top,64,500,0.935329
+num_anomalies,Dress,Top,128,500,0.948194
+latent_dim,Dress,Top,8,10,0.939693
+latent_dim,Dress,Top,8,50,0.940683
+latent_dim,Dress,Top,8,100,0.926573
+num_anomalies,Dress,Trouser,8,500,0.948676
+num_anomalies,Dress,Trouser,16,500,0.949396
+num_anomalies,Dress,Trouser,32,500,0.947013
+num_anomalies,Dress,Trouser,64,500,0.947073
+num_anomalies,Dress,Trouser,128,500,0.943508
+latent_dim,Dress,Trouser,8,10,0.941540
+latent_dim,Dress,Trouser,8,50,0.943296
+latent_dim,Dress,Trouser,8,100,0.944926
+num_anomalies,Dress,Pullover,8,500,0.922934
+num_anomalies,Dress,Pullover,16,500,0.932721
+num_anomalies,Dress,Pullover,32,500,0.926288
+num_anomalies,Dress,Pullover,64,500,0.926654
+num_anomalies,Dress,Pullover,128,500,0.932892
+latent_dim,Dress,Pullover,8,10,0.942538
+latent_dim,Dress,Pullover,8,50,0.941976
+latent_dim,Dress,Pullover,8,100,0.929365
+num_anomalies,Dress,Coat,8,500,0.921932
+num_anomalies,Dress,Coat,16,500,0.933207
+num_anomalies,Dress,Coat,32,500,0.934971
+num_anomalies,Dress,Coat,64,500,0.938844
+num_anomalies,Dress,Coat,128,500,0.942557
+latent_dim,Dress,Coat,8,10,0.938958
+latent_dim,Dress,Coat,8,50,0.945699
+latent_dim,Dress,Coat,8,100,0.932175
+num_anomalies,Dress,Sandal,8,500,0.921458
+num_anomalies,Dress,Sandal,16,500,0.918938
+num_anomalies,Dress,Sandal,32,500,0.918713
+num_anomalies,Dress,Sandal,64,500,0.920159
+num_anomalies,Dress,Sandal,128,500,0.919255
+latent_dim,Dress,Sandal,8,10,0.934901
+latent_dim,Dress,Sandal,8,50,0.922437
+latent_dim,Dress,Sandal,8,100,0.917872
+num_anomalies,Dress,Shirt,8,500,0.922311
+num_anomalies,Dress,Shirt,16,500,0.930701
+num_anomalies,Dress,Shirt,32,500,0.940591
+num_anomalies,Dress,Shirt,64,500,0.938888
+num_anomalies,Dress,Shirt,128,500,0.942014
+latent_dim,Dress,Shirt,8,10,0.937470
+latent_dim,Dress,Shirt,8,50,0.947553
+latent_dim,Dress,Shirt,8,100,0.940944
+num_anomalies,Dress,Sneaker,8,500,0.921897
+num_anomalies,Dress,Sneaker,16,500,0.917347
+num_anomalies,Dress,Sneaker,32,500,0.918483
+num_anomalies,Dress,Sneaker,64,500,0.917162
+num_anomalies,Dress,Sneaker,128,500,0.925346
+latent_dim,Dress,Sneaker,8,10,0.938491
+latent_dim,Dress,Sneaker,8,50,0.923485
+latent_dim,Dress,Sneaker,8,100,0.915857
+num_anomalies,Dress,Bag,8,500,0.915148
+num_anomalies,Dress,Bag,16,500,0.915224
+num_anomalies,Dress,Bag,32,500,0.912316
+num_anomalies,Dress,Bag,64,500,0.913754
+num_anomalies,Dress,Bag,128,500,0.922110
+latent_dim,Dress,Bag,8,10,0.938017
+latent_dim,Dress,Bag,8,50,0.937846
+latent_dim,Dress,Bag,8,100,0.919581
+num_anomalies,Dress,Ankle boot,8,500,0.915591
+num_anomalies,Dress,Ankle boot,16,500,0.922333
+num_anomalies,Dress,Ankle boot,32,500,0.918550
+num_anomalies,Dress,Ankle boot,64,500,0.919796
+num_anomalies,Dress,Ankle boot,128,500,0.922534
+latent_dim,Dress,Ankle boot,8,10,0.929914
+latent_dim,Dress,Ankle boot,8,50,0.924229
+latent_dim,Dress,Ankle boot,8,100,0.916008
+num_anomalies,Coat,Top,8,500,0.904222
+num_anomalies,Coat,Top,16,500,0.905494
+num_anomalies,Coat,Top,32,500,0.915310
+num_anomalies,Coat,Top,64,500,0.924700
+num_anomalies,Coat,Top,128,500,0.925681
+latent_dim,Coat,Top,8,10,0.911659
+latent_dim,Coat,Top,8,50,0.907000
+latent_dim,Coat,Top,8,100,0.908147
+num_anomalies,Coat,Trouser,8,500,0.905215
+num_anomalies,Coat,Trouser,16,500,0.911022
+num_anomalies,Coat,Trouser,32,500,0.912466
+num_anomalies,Coat,Trouser,64,500,0.910108
+num_anomalies,Coat,Trouser,128,500,0.914083
+latent_dim,Coat,Trouser,8,10,0.906574
+latent_dim,Coat,Trouser,8,50,0.898709
+latent_dim,Coat,Trouser,8,100,0.907457
+num_anomalies,Coat,Pullover,8,500,0.897336
+num_anomalies,Coat,Pullover,16,500,0.908247
+num_anomalies,Coat,Pullover,32,500,0.885119
+num_anomalies,Coat,Pullover,64,500,0.910766
+num_anomalies,Coat,Pullover,128,500,0.922680
+latent_dim,Coat,Pullover,8,10,0.885324
+latent_dim,Coat,Pullover,8,50,0.907344
+latent_dim,Coat,Pullover,8,100,0.899512
+num_anomalies,Coat,Dress,8,500,0.907905
+num_anomalies,Coat,Dress,16,500,0.909495
+num_anomalies,Coat,Dress,32,500,0.917739
+num_anomalies,Coat,Dress,64,500,0.921886
+num_anomalies,Coat,Dress,128,500,0.924986
+latent_dim,Coat,Dress,8,10,0.908680
+latent_dim,Coat,Dress,8,50,0.905260
+latent_dim,Coat,Dress,8,100,0.906332
+num_anomalies,Coat,Sandal,8,500,0.887866
+num_anomalies,Coat,Sandal,16,500,0.889420
+num_anomalies,Coat,Sandal,32,500,0.890118
+num_anomalies,Coat,Sandal,64,500,0.890264
+num_anomalies,Coat,Sandal,128,500,0.889758
+latent_dim,Coat,Sandal,8,10,0.904224
+latent_dim,Coat,Sandal,8,50,0.894064
+latent_dim,Coat,Sandal,8,100,0.894715
+num_anomalies,Coat,Shirt,8,500,0.895446
+num_anomalies,Coat,Shirt,16,500,0.916656
+num_anomalies,Coat,Shirt,32,500,0.929346
+num_anomalies,Coat,Shirt,64,500,0.925535
+num_anomalies,Coat,Shirt,128,500,0.936516
+latent_dim,Coat,Shirt,8,10,0.903100
+latent_dim,Coat,Shirt,8,50,0.898323
+latent_dim,Coat,Shirt,8,100,0.898636
+num_anomalies,Coat,Sneaker,8,500,0.888926
+num_anomalies,Coat,Sneaker,16,500,0.887193
+num_anomalies,Coat,Sneaker,32,500,0.887767
+num_anomalies,Coat,Sneaker,64,500,0.886929
+num_anomalies,Coat,Sneaker,128,500,0.888915
+latent_dim,Coat,Sneaker,8,10,0.905530
+latent_dim,Coat,Sneaker,8,50,0.897481
+latent_dim,Coat,Sneaker,8,100,0.894403
+num_anomalies,Coat,Bag,8,500,0.892302
+num_anomalies,Coat,Bag,16,500,0.888973
+num_anomalies,Coat,Bag,32,500,0.891014
+num_anomalies,Coat,Bag,64,500,0.892906
+num_anomalies,Coat,Bag,128,500,0.890162
+latent_dim,Coat,Bag,8,10,0.905677
+latent_dim,Coat,Bag,8,50,0.894722
+latent_dim,Coat,Bag,8,100,0.895778
+num_anomalies,Coat,Ankle boot,8,500,0.890299
+num_anomalies,Coat,Ankle boot,16,500,0.886810
+num_anomalies,Coat,Ankle boot,32,500,0.888042
+num_anomalies,Coat,Ankle boot,64,500,0.890661
+num_anomalies,Coat,Ankle boot,128,500,0.888464
+latent_dim,Coat,Ankle boot,8,10,0.900985
+latent_dim,Coat,Ankle boot,8,50,0.894728
+latent_dim,Coat,Ankle boot,8,100,0.893936
+num_anomalies,Sandal,Top,8,500,0.913795
+num_anomalies,Sandal,Top,16,500,0.915406
+num_anomalies,Sandal,Top,32,500,0.915190
+num_anomalies,Sandal,Top,64,500,0.915026
+num_anomalies,Sandal,Top,128,500,0.916274
+latent_dim,Sandal,Top,8,10,0.903069
+latent_dim,Sandal,Top,8,50,0.905562
+latent_dim,Sandal,Top,8,100,0.908223
+num_anomalies,Sandal,Trouser,8,500,0.914425
+num_anomalies,Sandal,Trouser,16,500,0.915370
+num_anomalies,Sandal,Trouser,32,500,0.914402
+num_anomalies,Sandal,Trouser,64,500,0.914739
+num_anomalies,Sandal,Trouser,128,500,0.915925
+latent_dim,Sandal,Trouser,8,10,0.896720
+latent_dim,Sandal,Trouser,8,50,0.903119
+latent_dim,Sandal,Trouser,8,100,0.908705
+num_anomalies,Sandal,Pullover,8,500,0.916861
+num_anomalies,Sandal,Pullover,16,500,0.914446
+num_anomalies,Sandal,Pullover,32,500,0.914617
+num_anomalies,Sandal,Pullover,64,500,0.914362
+num_anomalies,Sandal,Pullover,128,500,0.916067
+latent_dim,Sandal,Pullover,8,10,0.902999
+latent_dim,Sandal,Pullover,8,50,0.903729
+latent_dim,Sandal,Pullover,8,100,0.909278
+num_anomalies,Sandal,Dress,8,500,0.915502
+num_anomalies,Sandal,Dress,16,500,0.914059
+num_anomalies,Sandal,Dress,32,500,0.913877
+num_anomalies,Sandal,Dress,64,500,0.914853
+num_anomalies,Sandal,Dress,128,500,0.915987
+latent_dim,Sandal,Dress,8,10,0.899628
+latent_dim,Sandal,Dress,8,50,0.901045
+latent_dim,Sandal,Dress,8,100,0.908601
+num_anomalies,Sandal,Coat,8,500,0.912878
+num_anomalies,Sandal,Coat,16,500,0.915653
+num_anomalies,Sandal,Coat,32,500,0.915297
+num_anomalies,Sandal,Coat,64,500,0.914131
+num_anomalies,Sandal,Coat,128,500,0.915989
+latent_dim,Sandal,Coat,8,10,0.904094
+latent_dim,Sandal,Coat,8,50,0.903520
+latent_dim,Sandal,Coat,8,100,0.908034
+num_anomalies,Sandal,Shirt,8,500,0.915401
+num_anomalies,Sandal,Shirt,16,500,0.915250
+num_anomalies,Sandal,Shirt,32,500,0.915100
+num_anomalies,Sandal,Shirt,64,500,0.915812
+num_anomalies,Sandal,Shirt,128,500,0.916556
+latent_dim,Sandal,Shirt,8,10,0.899252
+latent_dim,Sandal,Shirt,8,50,0.904841
+latent_dim,Sandal,Shirt,8,100,0.909134
+num_anomalies,Sandal,Sneaker,8,500,0.950142
+num_anomalies,Sandal,Sneaker,16,500,0.959499
+num_anomalies,Sandal,Sneaker,32,500,0.967567
+num_anomalies,Sandal,Sneaker,64,500,0.973173
+num_anomalies,Sandal,Sneaker,128,500,0.970283
+latent_dim,Sandal,Sneaker,8,10,0.898929
+latent_dim,Sandal,Sneaker,8,50,0.924849
+latent_dim,Sandal,Sneaker,8,100,0.938323
+num_anomalies,Sandal,Bag,8,500,0.914605
+num_anomalies,Sandal,Bag,16,500,0.914073
+num_anomalies,Sandal,Bag,32,500,0.914869
+num_anomalies,Sandal,Bag,64,500,0.920111
+num_anomalies,Sandal,Bag,128,500,0.913863
+latent_dim,Sandal,Bag,8,10,0.902195
+latent_dim,Sandal,Bag,8,50,0.903620
+latent_dim,Sandal,Bag,8,100,0.908769
+num_anomalies,Sandal,Ankle boot,8,500,0.933740
+num_anomalies,Sandal,Ankle boot,16,500,0.927000
+num_anomalies,Sandal,Ankle boot,32,500,0.931720
+num_anomalies,Sandal,Ankle boot,64,500,0.933380
+num_anomalies,Sandal,Ankle boot,128,500,0.933011
+latent_dim,Sandal,Ankle boot,8,10,0.893435
+latent_dim,Sandal,Ankle boot,8,50,0.915706
+latent_dim,Sandal,Ankle boot,8,100,0.919987
+num_anomalies,Shirt,Top,8,500,0.809621
+num_anomalies,Shirt,Top,16,500,0.806971
+num_anomalies,Shirt,Top,32,500,0.819281
+num_anomalies,Shirt,Top,64,500,0.831188
+num_anomalies,Shirt,Top,128,500,0.827046
+latent_dim,Shirt,Top,8,10,0.830838
+latent_dim,Shirt,Top,8,50,0.831215
+latent_dim,Shirt,Top,8,100,0.818446
+num_anomalies,Shirt,Trouser,8,500,0.803091
+num_anomalies,Shirt,Trouser,16,500,0.807889
+num_anomalies,Shirt,Trouser,32,500,0.811838
+num_anomalies,Shirt,Trouser,64,500,0.811784
+num_anomalies,Shirt,Trouser,128,500,0.814426
+latent_dim,Shirt,Trouser,8,10,0.837539
+latent_dim,Shirt,Trouser,8,50,0.822962
+latent_dim,Shirt,Trouser,8,100,0.821116
+num_anomalies,Shirt,Pullover,8,500,0.806536
+num_anomalies,Shirt,Pullover,16,500,0.825025
+num_anomalies,Shirt,Pullover,32,500,0.833422
+num_anomalies,Shirt,Pullover,64,500,0.837208
+num_anomalies,Shirt,Pullover,128,500,0.814732
+latent_dim,Shirt,Pullover,8,10,0.824706
+latent_dim,Shirt,Pullover,8,50,0.814897
+latent_dim,Shirt,Pullover,8,100,0.828551
+num_anomalies,Shirt,Dress,8,500,0.812049
+num_anomalies,Shirt,Dress,16,500,0.824445
+num_anomalies,Shirt,Dress,32,500,0.829558
+num_anomalies,Shirt,Dress,64,500,0.834857
+num_anomalies,Shirt,Dress,128,500,0.830001
+latent_dim,Shirt,Dress,8,10,0.832256
+latent_dim,Shirt,Dress,8,50,0.831932
+latent_dim,Shirt,Dress,8,100,0.815144
+num_anomalies,Shirt,Coat,8,500,0.803423
+num_anomalies,Shirt,Coat,16,500,0.812728
+num_anomalies,Shirt,Coat,32,500,0.832714
+num_anomalies,Shirt,Coat,64,500,0.827970
+num_anomalies,Shirt,Coat,128,500,0.461946
+latent_dim,Shirt,Coat,8,10,0.832936
+latent_dim,Shirt,Coat,8,50,0.831029
+latent_dim,Shirt,Coat,8,100,0.821743
+num_anomalies,Shirt,Sandal,8,500,0.781516
+num_anomalies,Shirt,Sandal,16,500,0.783038
+num_anomalies,Shirt,Sandal,32,500,0.783835
+num_anomalies,Shirt,Sandal,64,500,0.785369
+num_anomalies,Shirt,Sandal,128,500,0.785217
+latent_dim,Shirt,Sandal,8,10,0.835849
+latent_dim,Shirt,Sandal,8,50,0.817276
+latent_dim,Shirt,Sandal,8,100,0.802935
+num_anomalies,Shirt,Sneaker,8,500,0.780477
+num_anomalies,Shirt,Sneaker,16,500,0.778511
+num_anomalies,Shirt,Sneaker,32,500,0.781918
+num_anomalies,Shirt,Sneaker,64,500,0.784178
+num_anomalies,Shirt,Sneaker,128,500,0.779254
+latent_dim,Shirt,Sneaker,8,10,0.831391
+latent_dim,Shirt,Sneaker,8,50,0.817662
+latent_dim,Shirt,Sneaker,8,100,0.803494
+num_anomalies,Shirt,Bag,8,500,0.792205
+num_anomalies,Shirt,Bag,16,500,0.795038
+num_anomalies,Shirt,Bag,32,500,0.797621
+num_anomalies,Shirt,Bag,64,500,0.795011
+num_anomalies,Shirt,Bag,128,500,0.799025
+latent_dim,Shirt,Bag,8,10,0.835667
+latent_dim,Shirt,Bag,8,50,0.824521
+latent_dim,Shirt,Bag,8,100,0.816387
+num_anomalies,Shirt,Ankle boot,8,500,0.778414
+num_anomalies,Shirt,Ankle boot,16,500,0.780212
+num_anomalies,Shirt,Ankle boot,32,500,0.787138
+num_anomalies,Shirt,Ankle boot,64,500,0.786253
+num_anomalies,Shirt,Ankle boot,128,500,0.792260
+latent_dim,Shirt,Ankle boot,8,10,0.836082
+latent_dim,Shirt,Ankle boot,8,50,0.818548
+latent_dim,Shirt,Ankle boot,8,100,0.802331
+num_anomalies,Sneaker,Top,8,500,0.991177
+num_anomalies,Sneaker,Top,16,500,0.991273
+num_anomalies,Sneaker,Top,32,500,0.991393
+num_anomalies,Sneaker,Top,64,500,0.991508
+num_anomalies,Sneaker,Top,128,500,0.991952
+latent_dim,Sneaker,Top,8,10,0.984605
+latent_dim,Sneaker,Top,8,50,0.987395
+latent_dim,Sneaker,Top,8,100,0.988307
+num_anomalies,Sneaker,Trouser,8,500,0.990952
+num_anomalies,Sneaker,Trouser,16,500,0.990752
+num_anomalies,Sneaker,Trouser,32,500,0.991318
+num_anomalies,Sneaker,Trouser,64,500,0.990805
+num_anomalies,Sneaker,Trouser,128,500,0.990097
+latent_dim,Sneaker,Trouser,8,10,0.985698
+latent_dim,Sneaker,Trouser,8,50,0.987641
+latent_dim,Sneaker,Trouser,8,100,0.988241
+num_anomalies,Sneaker,Pullover,8,500,0.990896
+num_anomalies,Sneaker,Pullover,16,500,0.991010
+num_anomalies,Sneaker,Pullover,32,500,0.991363
+num_anomalies,Sneaker,Pullover,64,500,0.991313
+num_anomalies,Sneaker,Pullover,128,500,0.991544
+latent_dim,Sneaker,Pullover,8,10,0.984150
+latent_dim,Sneaker,Pullover,8,50,0.987713
+latent_dim,Sneaker,Pullover,8,100,0.987890
+num_anomalies,Sneaker,Dress,8,500,0.991488
+num_anomalies,Sneaker,Dress,16,500,0.991213
+num_anomalies,Sneaker,Dress,32,500,0.990130
+num_anomalies,Sneaker,Dress,64,500,0.991107
+num_anomalies,Sneaker,Dress,128,500,0.991527
+latent_dim,Sneaker,Dress,8,10,0.985090
+latent_dim,Sneaker,Dress,8,50,0.987944
+latent_dim,Sneaker,Dress,8,100,0.988082
+num_anomalies,Sneaker,Coat,8,500,0.990970
+num_anomalies,Sneaker,Coat,16,500,0.991229
+num_anomalies,Sneaker,Coat,32,500,0.990633
+num_anomalies,Sneaker,Coat,64,500,0.990595
+num_anomalies,Sneaker,Coat,128,500,0.990644
+latent_dim,Sneaker,Coat,8,10,0.984404
+latent_dim,Sneaker,Coat,8,50,0.987473
+latent_dim,Sneaker,Coat,8,100,0.987839
+num_anomalies,Sneaker,Sandal,8,500,0.990834
+num_anomalies,Sneaker,Sandal,16,500,0.992928
+num_anomalies,Sneaker,Sandal,32,500,0.992624
+num_anomalies,Sneaker,Sandal,64,500,0.984410
+num_anomalies,Sneaker,Sandal,128,500,0.284187
+latent_dim,Sneaker,Sandal,8,10,0.985419
+latent_dim,Sneaker,Sandal,8,50,0.989749
+latent_dim,Sneaker,Sandal,8,100,0.989609
+num_anomalies,Sneaker,Shirt,8,500,0.991075
+num_anomalies,Sneaker,Shirt,16,500,0.991035
+num_anomalies,Sneaker,Shirt,32,500,0.990320
+num_anomalies,Sneaker,Shirt,64,500,0.990693
+num_anomalies,Sneaker,Shirt,128,500,0.990245
+latent_dim,Sneaker,Shirt,8,10,0.983498
+latent_dim,Sneaker,Shirt,8,50,0.987957
+latent_dim,Sneaker,Shirt,8,100,0.987517
+num_anomalies,Sneaker,Bag,8,500,0.990362
+num_anomalies,Sneaker,Bag,16,500,0.990152
+num_anomalies,Sneaker,Bag,32,500,0.989286
+num_anomalies,Sneaker,Bag,64,500,0.989796
+num_anomalies,Sneaker,Bag,128,500,0.989348
+latent_dim,Sneaker,Bag,8,10,0.985106
+latent_dim,Sneaker,Bag,8,50,0.987688
+latent_dim,Sneaker,Bag,8,100,0.988188
+num_anomalies,Sneaker,Ankle boot,8,500,0.989853
+num_anomalies,Sneaker,Ankle boot,16,500,0.989906
+num_anomalies,Sneaker,Ankle boot,32,500,0.989602
+num_anomalies,Sneaker,Ankle boot,64,500,0.989954
+num_anomalies,Sneaker,Ankle boot,128,500,0.991290
+latent_dim,Sneaker,Ankle boot,8,10,0.985770
+latent_dim,Sneaker,Ankle boot,8,50,0.988708
+latent_dim,Sneaker,Ankle boot,8,100,0.988181
+num_anomalies,Bag,Top,8,500,0.912314
+num_anomalies,Bag,Top,16,500,0.922305
+num_anomalies,Bag,Top,32,500,0.916553
+num_anomalies,Bag,Top,64,500,0.921320
+num_anomalies,Bag,Top,128,500,0.928841
+latent_dim,Bag,Top,8,10,0.862556
+latent_dim,Bag,Top,8,50,0.892633
+latent_dim,Bag,Top,8,100,0.910583
+num_anomalies,Bag,Trouser,8,500,0.904265
+num_anomalies,Bag,Trouser,16,500,0.904436
+num_anomalies,Bag,Trouser,32,500,0.897963
+num_anomalies,Bag,Trouser,64,500,0.903001
+num_anomalies,Bag,Trouser,128,500,0.899140
+latent_dim,Bag,Trouser,8,10,0.838952
+latent_dim,Bag,Trouser,8,50,0.885778
+latent_dim,Bag,Trouser,8,100,0.890823
+num_anomalies,Bag,Pullover,8,500,0.918019
+num_anomalies,Bag,Pullover,16,500,0.927181
+num_anomalies,Bag,Pullover,32,500,0.929021
+num_anomalies,Bag,Pullover,64,500,0.934265
+num_anomalies,Bag,Pullover,128,500,0.944643
+latent_dim,Bag,Pullover,8,10,0.898832
+latent_dim,Bag,Pullover,8,50,0.882123
+latent_dim,Bag,Pullover,8,100,0.906662
+num_anomalies,Bag,Dress,8,500,0.909618
+num_anomalies,Bag,Dress,16,500,0.913648
+num_anomalies,Bag,Dress,32,500,0.913838
+num_anomalies,Bag,Dress,64,500,0.915044
+num_anomalies,Bag,Dress,128,500,0.918847
+latent_dim,Bag,Dress,8,10,0.856595
+latent_dim,Bag,Dress,8,50,0.896175
+latent_dim,Bag,Dress,8,100,0.899599
+num_anomalies,Bag,Coat,8,500,0.925563
+num_anomalies,Bag,Coat,16,500,0.927541
+num_anomalies,Bag,Coat,32,500,0.932783
+num_anomalies,Bag,Coat,64,500,0.933984
+num_anomalies,Bag,Coat,128,500,0.940418
+latent_dim,Bag,Coat,8,10,0.876256
+latent_dim,Bag,Coat,8,50,0.905489
+latent_dim,Bag,Coat,8,100,0.919028
+num_anomalies,Bag,Sandal,8,500,0.921314
+num_anomalies,Bag,Sandal,16,500,0.925291
+num_anomalies,Bag,Sandal,32,500,0.921054
+num_anomalies,Bag,Sandal,64,500,0.919022
+num_anomalies,Bag,Sandal,128,500,0.925347
+latent_dim,Bag,Sandal,8,10,0.858551
+latent_dim,Bag,Sandal,8,50,0.889323
+latent_dim,Bag,Sandal,8,100,0.905389
+num_anomalies,Bag,Shirt,8,500,0.924098
+num_anomalies,Bag,Shirt,16,500,0.931973
+num_anomalies,Bag,Shirt,32,500,0.946586
+num_anomalies,Bag,Shirt,64,500,0.941021
+num_anomalies,Bag,Shirt,128,500,0.952889
+latent_dim,Bag,Shirt,8,10,0.874660
+latent_dim,Bag,Shirt,8,50,0.913278
+latent_dim,Bag,Shirt,8,100,0.924913
+num_anomalies,Bag,Sneaker,8,500,0.927145
+num_anomalies,Bag,Sneaker,16,500,0.921206
+num_anomalies,Bag,Sneaker,32,500,0.926023
+num_anomalies,Bag,Sneaker,64,500,0.920891
+num_anomalies,Bag,Sneaker,128,500,0.928005
+latent_dim,Bag,Sneaker,8,10,0.877793
+latent_dim,Bag,Sneaker,8,50,0.892944
+latent_dim,Bag,Sneaker,8,100,0.902462
+num_anomalies,Bag,Ankle boot,8,500,0.908952
+num_anomalies,Bag,Ankle boot,16,500,0.919720
+num_anomalies,Bag,Ankle boot,32,500,0.905078
+num_anomalies,Bag,Ankle boot,64,500,0.905634
+num_anomalies,Bag,Ankle boot,128,500,0.913887
+latent_dim,Bag,Ankle boot,8,10,0.846870
+latent_dim,Bag,Ankle boot,8,50,0.877886
+latent_dim,Bag,Ankle boot,8,100,0.903181
+num_anomalies,Ankle boot,Top,8,500,0.979112
+num_anomalies,Ankle boot,Top,16,500,0.979291
+num_anomalies,Ankle boot,Top,32,500,0.979480
+num_anomalies,Ankle boot,Top,64,500,0.979307
+num_anomalies,Ankle boot,Top,128,500,0.979885
+latent_dim,Ankle boot,Top,8,10,0.969302
+latent_dim,Ankle boot,Top,8,50,0.980613
+latent_dim,Ankle boot,Top,8,100,0.981820
+num_anomalies,Ankle boot,Trouser,8,500,0.980493
+num_anomalies,Ankle boot,Trouser,16,500,0.980404
+num_anomalies,Ankle boot,Trouser,32,500,0.979290
+num_anomalies,Ankle boot,Trouser,64,500,0.980406
+num_anomalies,Ankle boot,Trouser,128,500,0.980026
+latent_dim,Ankle boot,Trouser,8,10,0.962964
+latent_dim,Ankle boot,Trouser,8,50,0.979893
+latent_dim,Ankle boot,Trouser,8,100,0.981489
+num_anomalies,Ankle boot,Pullover,8,500,0.979854
+num_anomalies,Ankle boot,Pullover,16,500,0.980254
+num_anomalies,Ankle boot,Pullover,32,500,0.980400
+num_anomalies,Ankle boot,Pullover,64,500,0.979896
+num_anomalies,Ankle boot,Pullover,128,500,0.980014
+latent_dim,Ankle boot,Pullover,8,10,0.968680
+latent_dim,Ankle boot,Pullover,8,50,0.979582
+latent_dim,Ankle boot,Pullover,8,100,0.980131
+num_anomalies,Ankle boot,Dress,8,500,0.980241
+num_anomalies,Ankle boot,Dress,16,500,0.978751
+num_anomalies,Ankle boot,Dress,32,500,0.979187
+num_anomalies,Ankle boot,Dress,64,500,0.980035
+num_anomalies,Ankle boot,Dress,128,500,0.979541
+latent_dim,Ankle boot,Dress,8,10,0.954711
+latent_dim,Ankle boot,Dress,8,50,0.979381
+latent_dim,Ankle boot,Dress,8,100,0.980305
+num_anomalies,Ankle boot,Coat,8,500,0.980054
+num_anomalies,Ankle boot,Coat,16,500,0.980525
+num_anomalies,Ankle boot,Coat,32,500,0.980636
+num_anomalies,Ankle boot,Coat,64,500,0.979759
+num_anomalies,Ankle boot,Coat,128,500,0.979709
+latent_dim,Ankle boot,Coat,8,10,0.971647
+latent_dim,Ankle boot,Coat,8,50,0.981219
+latent_dim,Ankle boot,Coat,8,100,0.980819
+num_anomalies,Ankle boot,Sandal,8,500,0.981459
+num_anomalies,Ankle boot,Sandal,16,500,0.606341
+num_anomalies,Ankle boot,Sandal,32,500,0.536462
+num_anomalies,Ankle boot,Sandal,64,500,0.566341
+num_anomalies,Ankle boot,Sandal,128,500,0.551100
+latent_dim,Ankle boot,Sandal,8,10,0.968478
+latent_dim,Ankle boot,Sandal,8,50,0.980217
+latent_dim,Ankle boot,Sandal,8,100,0.982081
+num_anomalies,Ankle boot,Shirt,8,500,0.979347
+num_anomalies,Ankle boot,Shirt,16,500,0.980311
+num_anomalies,Ankle boot,Shirt,32,500,0.980757
+num_anomalies,Ankle boot,Shirt,64,500,0.979466
+num_anomalies,Ankle boot,Shirt,128,500,0.980907
+latent_dim,Ankle boot,Shirt,8,10,0.970628
+latent_dim,Ankle boot,Shirt,8,50,0.980260
+latent_dim,Ankle boot,Shirt,8,100,0.980487
+num_anomalies,Ankle boot,Sneaker,8,500,0.986165
+num_anomalies,Ankle boot,Sneaker,16,500,0.986414
+num_anomalies,Ankle boot,Sneaker,32,500,0.989758
+num_anomalies,Ankle boot,Sneaker,64,500,0.987395
+num_anomalies,Ankle boot,Sneaker,128,500,0.987070
+latent_dim,Ankle boot,Sneaker,8,10,0.973849
+latent_dim,Ankle boot,Sneaker,8,50,0.982483
+latent_dim,Ankle boot,Sneaker,8,100,0.981800
+num_anomalies,Ankle boot,Bag,8,500,0.980263
+num_anomalies,Ankle boot,Bag,16,500,0.981601
+num_anomalies,Ankle boot,Bag,32,500,0.981423
+num_anomalies,Ankle boot,Bag,64,500,0.981298
+num_anomalies,Ankle boot,Bag,128,500,0.982296
+latent_dim,Ankle boot,Bag,8,10,0.972627
+latent_dim,Ankle boot,Bag,8,50,0.980606
+latent_dim,Ankle boot,Bag,8,100,0.980696
