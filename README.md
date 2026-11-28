@@ -7,11 +7,17 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## Abstract
-Autoencoders are widely used for anomaly detection: trained to reconstruct normal data, they reconstruct unusual inputs poorly, and the reconstruction error serves as an anomaly score. In practice, however, they often generalise well enough to reconstruct anomalies too, and in the semi-supervised setting the few labelled anomalies that are available are usually left out of training. This project studies **Negative Learning** (Munawar et al., 2017), which uses those labelled anomalies explicitly. Training alternates two phases on the same weights: a positive phase that minimises the reconstruction error on normal data, and a negative phase that maximises it on the known anomalies, so that the model learns to reconstruct only the normal distribution. The method is first reproduced on MNIST and then evaluated on Fashion-MNIST with the few-anomaly protocol of Angiulli, Fassetti and Ferragina (2023): each class in turn is taken as normal and each other class as the known anomaly, with 8 to 128 labelled anomalies, for a total of **450 training runs**, followed by 270 more on the size of the latent space. With only **8 labelled anomalies**, the mean ROC-AUC ranges from about **0.80 to 0.99** depending on the normal class, on a test set that also contains anomaly types never seen in training. The size of the latent space matters little on average, and the few failures happen when the labelled anomalies closely resemble the normal class, such as sandals for ankle boots.
+Autoencoders are widely used for anomaly detection: trained to reconstruct normal data, they reconstruct unusual inputs poorly, and the reconstruction error serves as an anomaly score. In practice, however, they often generalise well enough to reconstruct anomalies too, and in the semi-supervised setting the few labelled anomalies that are available are usually left out of training. This project studies **Negative Learning** (Munawar et al., 2017), which uses those labelled anomalies explicitly. Training alternates two phases on the same weights: a positive phase that minimises the reconstruction error on normal data, and a negative phase that maximises it on the known anomalies, so that the model learns to reconstruct only the normal distribution. The method is first reproduced on MNIST, where it raises the ROC-AUC from 0.771 for a standard autoencoder to 0.966, and then evaluated on Fashion-MNIST with the few-anomaly protocol of Angiulli, Fassetti and Ferragina (2023): each class in turn is taken as normal and each other class as the known anomaly, with 8 to 128 labelled anomalies, for a total of **450 training runs**, followed by 270 more on the size of the latent space. With only **8 labelled anomalies**, the mean ROC-AUC ranges from about **0.80 to 0.99** depending on the normal class, on a test set that also contains anomaly types never seen in training. The size of the latent space matters little on average, and the few failures happen when the labelled anomalies closely resemble the normal class, such as sandals for ankle boots.
 
 **Keywords:** anomaly detection, autoencoders, negative learning, semi-supervised learning, TensorFlow, Keras
 
-<p align="center"><img alt="MNIST reconstructions: normal digits reconstructed well, anomalies destroyed" src="assets/mnist_reconstructions.png" width="760"></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-how-it-works-dark.svg">
+  <img alt="A real MNIST run: in the positive phase the autoencoder rebuilds images of the digit 8 well; in the negative phase it learns to destroy 100 labelled anomalies (1, 3, 5, 9); at test time a new 8 gets error 12, a 3 gets 679 and a 7, a type never seen, gets 207" src="assets/nl-how-it-works-light.svg" width="900">
+</picture>
+</p>
+<p align="center"><sub>A real run on MNIST with the normal digit 8. The same autoencoder learns to rebuild 8s (positive phase) and to destroy the labelled anomalies (negative phase); at test time the reconstruction error is the anomaly score.</sub></p>
 
 ## Contents
 - [How it works](#how-it-works)
@@ -22,13 +28,6 @@ Autoencoders are widely used for anomaly detection: trained to reconstruct norma
 - [References](#references)
 
 ## How it works
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/negative-learning-dark.svg">
-  <img alt="Training alternates a positive phase on normal data (minimise reconstruction error) and a negative phase on anomalies (maximise it); at test time the reconstruction error is the anomaly score" src="assets/negative-learning-light.svg" width="820">
-</picture>
-</p>
-
 The same weights θ are trained with two opposite objectives ([Munawar et al., 2017](https://arxiv.org/abs/1708.08985)):
 
 | Phase | Data | Objective | In the code |
@@ -83,10 +82,26 @@ The model is a shallow autoencoder (Dense 784 → latent with ReLU, then Dense �
 
 All 720 AUC values are in [`data/fashion_mnist_auc.csv`](data/fashion_mnist_auc.csv), one row per run.
 
-### 3. What does the network actually do? (MNIST, figure at the top)
-- **Normal digits** (the 8s) are rebuilt faithfully.
-- **Anomalies used in training** are turned into "negatives" of the input, which gives a high error, as intended.
-- **Anomalies never seen in training** behave inconsistently: many get a high error, but some (e.g. 2s and 4s) are rebuilt almost perfectly.
+### 3. What does Negative Learning change? (MNIST)
+Same setting as the report's MNIST experiment: normal digit 8, 25 labelled anomalies of each of 1, 3, 5 and 9 (seed 35), latent size 500, 200 alternations. As a reference, the same autoencoder is trained on the normal digit only, for the same 201 epochs. Test set: the 10,000 MNIST test images, 974 of them 8s.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-comparison-dark.svg">
+  <img alt="The same test images through a standard autoencoder and through Negative Learning: the standard one rebuilds anomalies almost intact and their errors overlap with the normal ones; Negative Learning rebuilds the 8s and destroys the anomalies, pushing their errors up" src="assets/nl-comparison-light.svg" width="900">
+</picture>
+</p>
+
+| Model | AUC, all anomalies | seen types (1, 3, 5, 9) | unseen types (0, 2, 4, 6, 7) |
+|---|---:|---:|---:|
+| Standard autoencoder | 0.771 | 0.603 | 0.907 |
+| **Negative Learning** | **0.966** | **0.980** | **0.955** |
+
+- **The standard autoencoder rebuilds anomalies too.** It generalises well enough to redraw other digits, so a 3 or a 5 comes out almost intact and its error is barely higher than an 8's.
+- **Negative Learning destroys the anomalies it was shown**: they come out as "negatives" of the input. Their median error is 232, against 9.6 for normal digits.
+- **Unseen anomaly types** fall in between (median error 50.6). Most still score well above normal digits, but this part varies between runs: in the run shown in the report, some 2s and 4s were rebuilt almost perfectly.
+
+[`scripts/compare_standard_ae.py`](scripts/compare_standard_ae.py) reproduces this table in about 10 minutes on a laptop CPU.
 
 > [!TIP]
 > The method has two limits: it behaves inconsistently on anomalies never seen in training, and it can collapse when the known anomalies look like the normal class. An **adaptive schedule** that balances negative and positive iterations is the natural next step.
@@ -128,6 +143,7 @@ src/
   AE_architectures.py       shallow / deep / convolutional / PCA autoencoders *
   create_dataset.py         one-vs-many / one-vs-all splits of MNIST, Fashion-MNIST, CIFAR-10 *
   visualization.py          AUC (mean ± std), loss and reconstruction plots
+scripts/compare_standard_ae.py  MNIST: Negative Learning vs a standard autoencoder (table in section 3)
 data/fashion_mnist_auc.csv  ROC-AUC of all 720 runs of the original experiments
 docs/report_it.pdf          full project report (Italian, 32 pages)
 assets/                     figures used in this README
