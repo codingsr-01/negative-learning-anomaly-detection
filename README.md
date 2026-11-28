@@ -88,16 +88,18 @@ Same setting as the report's MNIST experiment: normal digit 8, 25 labelled anoma
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nl-test-dark.svg">
-  <img alt="The same test images through a standard autoencoder and through Negative Learning, with the reconstruction error under each output: the standard autoencoder rebuilds anomalies almost intact, with errors between 0.5 and 8.2 like the 8s (0.7 and 2.0), AUC 0.771; Negative Learning gives the 8s errors of 10 and 12 and the anomalies 31 to 629, AUC 0.966" src="assets/nl-test-light.svg" width="900">
+  <img alt="Three steps. 1: autoencoder A is trained on the eights only, autoencoder B on the eights plus 100 labelled anomalies. 2: both rebuild the same new test images; A rebuilds anomalies almost intact, so 3 of 8 anomalies stay below its alarm threshold, while B destroys them and finds all 8. 3: on the whole test set, with 5% false alarms on the eights, A finds 48% of the anomalies and B 84%" src="assets/nl-test-light.svg" width="900">
 </picture>
 </p>
 
-| Model | AUC, all anomalies | seen types (1, 3, 5, 9) | unseen types (0, 2, 4, 6, 7) |
-|---|---:|---:|---:|
-| Standard autoencoder | 0.771 | 0.603 | 0.907 |
-| **Negative Learning** | **0.966** | **0.980** | **0.955** |
+| Model | anomalies found at 5% false alarms | seen types (1, 3, 5, 9) | unseen types (0, 2, 4, 6, 7) | AUC |
+|---|---:|---:|---:|---:|
+| A: standard autoencoder | 47.9% | 25.6% | 66.0% | 0.771 |
+| **B: Negative Learning** | **84.4%** | **91.3%** | **78.8%** | **0.966** |
 
-- **The standard autoencoder rebuilds anomalies too.** It generalises well enough to redraw other digits, so a 3 or a 5 comes out almost intact and its error is barely higher than an 8's.
+*Anomalies found*: share of the 9,026 anomalous test images whose error is above the alarm threshold, set so that only 5% of the normal eights raise an alarm (A: error 2.1, B: error 25.1). *AUC*: the same comparison over all possible thresholds (1 = perfect, 0.5 = chance).
+
+- **The standard autoencoder rebuilds anomalies too.** It generalises well enough to redraw other digits, so a 3 or a 5 comes out almost intact and its error is barely higher than an 8's. In the figure, a 1 even gets a lower error (0.5) than both eights.
 - **Negative Learning destroys the anomalies it was shown**: they come out as "negatives" of the input. Their median error is 232, against 9.6 for normal digits.
 - **Unseen anomaly types** fall in between (median error 50.6). Most still score well above normal digits, but this part varies between runs: in the run shown in the report, some 2s and 4s were rebuilt almost perfectly.
 

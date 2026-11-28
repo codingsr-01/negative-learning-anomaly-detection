@@ -54,10 +54,12 @@ def main():
     normal = digits == NORMAL
     seen = np.isin(digits, SEEN)
     unseen = ~normal & ~seen
-    print(f"\n{'model':22}{'AUC all':>9}{'seen':>8}{'unseen':>8}   median error: normal / seen / unseen")
-    for name, err in (("standard autoencoder", err_std), ("Negative Learning", err_nl)):
-        print(f"{name:22}{auc(err, normal, ~normal):9.3f}{auc(err, normal, seen):8.3f}{auc(err, normal, unseen):8.3f}"
-              f"   {np.median(err[normal]):.1f} / {np.median(err[seen]):.1f} / {np.median(err[unseen]):.1f}")
+    print(f"\n{'model':22}{'threshold':>10}{'found':>8}{'seen':>8}{'unseen':>8}{'AUC':>8}")
+    for name, err in (("A: standard", err_std), ("B: Negative Learning", err_nl)):
+        thr = np.percentile(err[normal], 95)          # only 5% of the normal eights raise an alarm
+        print(f"{name:22}{thr:10.1f}{np.mean(err[~normal] > thr):8.1%}{np.mean(err[seen] > thr):8.1%}"
+              f"{np.mean(err[unseen] > thr):8.1%}{auc(err, normal, ~normal):8.3f}")
+    print("found = share of the anomalous test images above the alarm threshold")
     if a.out:
         np.savez_compressed(a.out, digits=digits, err_nl=err_nl, err_std=err_std)
         print("saved", a.out)
