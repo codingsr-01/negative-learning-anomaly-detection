@@ -13,11 +13,11 @@ Autoencoders are widely used for anomaly detection: trained to reconstruct norma
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-how-it-works-dark.svg">
-  <img alt="A real MNIST run: in the positive phase the autoencoder rebuilds images of the digit 8 well; in the negative phase it learns to destroy 100 labelled anomalies (1, 3, 5, 9); at test time a new 8 gets error 12, a 3 gets 679 and a 7, a type never seen, gets 207" src="assets/nl-how-it-works-light.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-training-dark.svg">
+  <img alt="Training on a real MNIST run: in the positive phase the autoencoder learns to rebuild the normal digit 8 well; in the negative phase the same network learns to rebuild 100 labelled anomalies (1, 3, 5, 9) badly; the two phases alternate 200 times" src="assets/nl-training-light.svg" width="900">
 </picture>
 </p>
-<p align="center"><sub>A real run on MNIST with the normal digit 8. The same autoencoder learns to rebuild 8s (positive phase) and to destroy the labelled anomalies (negative phase); at test time the reconstruction error is the anomaly score.</sub></p>
+<p align="center"><sub>A real run on MNIST with the normal digit 8: one autoencoder learns to rebuild the 8s well and the labelled anomalies badly. At test time its reconstruction error is the anomaly score (see the second figure, in section 3).</sub></p>
 
 ## Contents
 - [How it works](#how-it-works)
@@ -87,8 +87,8 @@ Same setting as the report's MNIST experiment: normal digit 8, 25 labelled anoma
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-comparison-dark.svg">
-  <img alt="The same test images through a standard autoencoder and through Negative Learning: the standard one rebuilds anomalies almost intact and their errors overlap with the normal ones; Negative Learning rebuilds the 8s and destroys the anomalies, pushing their errors up" src="assets/nl-comparison-light.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nl-test-dark.svg">
+  <img alt="The same test images through a standard autoencoder and through Negative Learning, with the reconstruction error under each output: the standard autoencoder rebuilds anomalies almost intact, with errors between 0.5 and 8.2 like the 8s (0.7 and 2.0), AUC 0.771; Negative Learning gives the 8s errors of 10 and 12 and the anomalies 31 to 629, AUC 0.966" src="assets/nl-test-light.svg" width="900">
 </picture>
 </p>
 
